@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lato";
+}
+
+.nav {
+    background-color: #03588C;
+    height: 150px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h1 {
+    color: #fff;
+    font-family: "Orbitron";
+}
+
+.logo {
+    height: 100px;
+}
+
+.container {
+    display: flex;
+}
+
+.left {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+
+.right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+
+tr {
+    display: flex;
+    
+    flex-direction: column;
+}
+
+table, tr {
+    border: 1px solid ;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabela {
+    background-color: #03588C;
+    padding: 50px;
+    border-radius: 25px;
+}
+
+table {
+    background-color: #fff;
+}
+
+thead th{
+    display: flex;
+    justify-content: center;
+}
+
+tbody {
+    display: flex;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid ;
+    border-collapse: collapse;
+
+}
+
+textarea {
+    height: 20px;
+}
+
+fieldset {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background-color: #03588C;
+    color: white;
+    height: 500px;
+    width: 600px;
+    border: 1px solid;
+    border-radius: 20px;
+}
+
+button{
+    height: 50px;
+    width: 150px;
+    background-color: #2379af ;
+    border-radius: 15px;
+    border: none;
+    color: #ffff;
+}
+
+
+legend {
+    font-size: 30px;
+    margin: 20px;
+}
+
+input{
+    background-color: #dbf4ff;
+    border: none;
+    border-radius: 5px;
+    height: 25px;
+    width: 350px;
+    
+}
+
+textarea{
+    background-color: #dbf4ff;
+    border: none;
+    border-radius: 5px;
+    height: 25px;
+    width: 350px;
+}
+
+footer {
+    background-color: #03588C;
+    height: 115px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p{
+    color: #fff;
+}
